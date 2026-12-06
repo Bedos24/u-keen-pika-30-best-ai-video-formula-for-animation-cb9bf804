@@ -19,7 +19,7 @@ const QUALITY: string =
 const WORKFLOW: string =
   "WORKFLOW: sheet → storyboard → generate (Pika/Kling) → voice → mix (CapCut) → check each frame vs sheet.";
 const SCENE1: string =
-  "S1: Milo walks alone in gentle rain, lantern unlit; rain SFX, piano low.";
+  "S1: Milo walks alone in gentle rain, lantern unlit, scarf tucked tight; rain SFX, piano low.";
 const SCENE2: string =
   "S2: lantern glows warm gold, rain turns to sparkles; piano swells, Milo meows.";
 const SCENE3: string =
